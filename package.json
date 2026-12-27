@@ -1,0 +1,22 @@
+{
+  "name": "row101",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Can a preview support that claim? A local Knolo pack with executable counterexamples.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "demo": "node demo.mjs",
+    "check": "node proof.mjs check",
+    "replay": "node proof.mjs replay"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}
